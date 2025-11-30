@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "rootDirs": [
+      "./nodes",
+      "./credentials"
+    ],
+    "outDir": "./dist",
+    "target": "ES2019",
+    "module": "commonjs",
+    "lib": [
+      "ES2019",
+      "DOM"
+    ],
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "./nodes",
+    "./credentials"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
+
